@@ -51,7 +51,7 @@ while (1) {
 #define INC_CAN_MANAGER_HPP_
 
 #include <cstdint>
-#include "Lighting/Inc/conversions.hpp"
+#include "conversions.hpp"
 
 class CANManager {
 public:
