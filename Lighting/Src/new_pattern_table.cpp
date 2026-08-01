@@ -55,11 +55,11 @@ const ZoneAppearance pattern_table[STATE_COUNT][CD_LENGTH] = {
 
 	// TRANSITION_GROUND (0) -- active: MAIN, BEACON
 	{
-		SOLID(PURPLE, 5),                  // CD_MAIN
+		SOLID(CYAN, 5),                    // CD_MAIN
 		OFF(),                              // CD_TAXI
 		OFF(),                              // CD_LANDING
 		OFF(),                              // CD_NAV
-		BREATHE(RED, 2000, 0, 50),          // CD_BEACON
+		BREATHE(CYAN, 2000, 0, 50),          // CD_BEACON
 		OFF(),                              // CD_STROBE
 		OFF(),                              // CD_BRAKE
 		OFF(),                              // CD_SEARCH

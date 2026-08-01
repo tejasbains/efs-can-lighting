@@ -6,8 +6,7 @@
  * what one zone (ControlDomain) looks like: whether it's lit, its colour, its
  * brightness, and which animation (if any) drives it over time.
  *
- * "Off" is expressed by `active = false`, never by `brightness = 0` — one
- * representation only.
+ * "Off" is expressed by `active = false`
  *
  *  Author: Avi
  */
@@ -26,17 +25,17 @@ enum AnimType {
 };
 
 struct AnimParams {
-	uint16_t period_ms;   // full cycle length
-	uint8_t  min_pct;     // BREATHE floor  (0-100)
-	uint8_t  max_pct;     // BREATHE ceiling (0-100)
+	uint16_t period_ms;   
+	uint8_t  min_pct;     
+	uint8_t  max_pct;     
 };
 
 struct ZoneAppearance {
-	bool          active;      // is this zone lit in this state?
-	RGB_colour_t  colour;      // from the conversions.hpp palette
+	bool          active;      
+	RGB_colour_t  colour;     
 	uint8_t       brightness;  // 0-100 PERCENT — not 0-255
 	AnimType      animation;
 	AnimParams    params;
 };
 
-#endif /* INC_NEW_PATTERN_TYPES_HPP_ */
+#endif 

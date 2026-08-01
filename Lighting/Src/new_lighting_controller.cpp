@@ -2,10 +2,7 @@
  * new_lighting_controller.cpp
  *
  * Implements the four entry points declared in new_lighting_controller.hpp
- * plus the internal animation engine (see LIGHTING_MIGRATION_SPEC.md §9).
- * No LED-class hierarchy, no per-domain LightingController object -- board
- * facts come entirely from the selected config header (new_rev4_config.hpp
- * / new_rev5_config.hpp), and Push_Leds is a flat byte encoder.
+ * plus the internal animation engine (see LIGHTING_MIGRATION_SPEC.md)
  *
  *  Author: Avi
  */
@@ -61,9 +58,7 @@ void reset_animation_state() {
 }
 
 void update_animations(uint32_t tick) {
-	(void) tick; // Pacing is call-cadence based: the caller guarantees ~20ms
-	             // between calls (spec §9.6), so per-zone static state (not
-	             // the absolute tick value) drives ramp/stage timing.
+	(void) tick; 
 	for (int z = 0; z < CD_LENGTH; ++z) {
 		ZoneAppearance &appearance = current_appearance[z];
 		AnimState &state = animation_state[z];
@@ -88,10 +83,7 @@ void update_animations(uint32_t tick) {
 		}
 
 		case ANIM_STROBE:
-			// Double-flash then idle, cycling every period_ms (8 stages):
-			// ON, OFF, ON, OFF, idle, idle, idle, idle. Rhythm only, ported
-			// from legacy TIM7_100msCallback -- NOT its BEACON-coupled
-			// cascade structure (spec §9.3).
+			
 			if (++state.stage_ticks >= STROBE_STAGE_TICKS) {
 				state.stage_ticks = 0;
 				state.stage = static_cast<uint8_t>((state.stage + 1) % STROBE_NUM_STAGES);
@@ -143,11 +135,7 @@ void Generate_Leds(uint32_t tick) {
 	}
 
 	// Zone overlap: zones are applied in ascending index order, so a higher-numbered
-	// zone overwrites a lower-numbered one on any shared LED. This mirrors the legacy
-	// behaviour, which iterated domains ascending and let later writes win.
-	// NOTE: it is unclear whether the legacy ordering was an intentional priority scheme
-	// or an incidental side effect of loop order. It has been preserved deliberately
-	// rather than replaced, pending confirmation from the original authors.
+	// zone overwrites a lower-numbered one on any shared LED.
 	for (int z = 0; z < CD_LENGTH; ++z) {
 		if (!current_appearance[z].active) {
 			continue;
@@ -203,14 +191,7 @@ void Push_Leds() {
 	}
 }
 
-//////////////////////////////////////////
-// DMA CALLBACKS
-//////////////////////////////////////////
-// Ported from legacy lighting_controller.cpp (§9.5 reuse note) -- the
-// double-buffer memcpy that keeps output flicker-free. These are fixed HAL
-// weak-callback names; see LIGHTING_MIGRATION_SPEC.md's build-integration
-// note regarding the (out-of-scope-for-this-task) collision this creates
-// with the still-untouched legacy lighting_controller.cpp.
+
 void HAL_TIM_PWM_PulseFinishedHalfCpltCallback(TIM_HandleTypeDef *htim) {
 	(void) htim;
 	// | BANK 1 | BANK 2 |

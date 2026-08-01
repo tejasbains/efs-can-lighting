@@ -44,7 +44,7 @@ void MX_CAN1_Init(void);
 
 /* USER CODE BEGIN Prototypes */
 
-/* Owned by can.c — see USER CODE BEGIN/END 1 in can.c for definitions. */
+/* Owned by can.c; see Lighting/Lighting.md (PineCAN). */
 PineCAN_Status initCAN(void);
 void canService(void);
 uint64_t canGetLatestVehicleState(void);

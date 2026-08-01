@@ -64,8 +64,7 @@ enum ControlDomain {
 
 
 /* For transitioning to lighting control states (?):
- * TODO: Figure out if something should be done with these
- */
+*/
 
 enum LightingStateTransition {
 	TRANSITION_GROUND = 0,

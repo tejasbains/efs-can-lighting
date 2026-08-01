@@ -10,3 +10,16 @@ REV5 Debug/
 REV5 Release/
 REV4 Debug/
 REV4 Release/
+
+# Kiro spec / agent docs (not required to build)
+.kiro/
+
+# Working notes / setup guides (not required to build)
+STM32CUBEIDE_SETUP.md
+LIGHTING_OLD_VS_NEW.md
+
+# Generated build/tooling artifacts
+cmake-build-*/
+build/
+compile_commands.json
+.cache/

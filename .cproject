@@ -120,9 +120,9 @@
 						</toolChain>
 					</folderInfo>
 					<sourceEntries>
-						<entry excluding="Src/canard.c|Src/canard_stm32_driver.c|Src/can_controller.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
-						<entry excluding="Src/lighting_controller.cpp|Src/sk6812.cpp|Src/ws2812.cpp|Src/led.cpp|Src/rev4_lighting_control_state_classes.cpp|Src/rev5_lighting_control_state_classes.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
 						<entry excluding="pinecan_libcanard/tests|pinecan_libcanard/examples|pinecan_libcanard/drivers|pinecan_libcanard/canard" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="pinecan_linked_folders"/>
 					</sourceEntries>
 				</configuration>
@@ -252,10 +252,10 @@
 						</toolChain>
 					</folderInfo>
 					<sourceEntries>
-						<entry excluding="Src/canard.c|Src/canard_stm32_driver.c|Src/can_controller.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
-						<entry excluding="Src/lighting_demos.cpp" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Demos"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Demos"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
-						<entry excluding="Src/lighting_controller.cpp|Src/sk6812.cpp|Src/ws2812.cpp|Src/led.cpp|Src/rev4_lighting_control_state_classes.cpp|Src/rev5_lighting_control_state_classes.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
 						<entry excluding="pinecan_libcanard/tests|pinecan_libcanard/examples|pinecan_libcanard/drivers|pinecan_libcanard/canard" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="pinecan_linked_folders"/>
 					</sourceEntries>
 				</configuration>
@@ -381,9 +381,9 @@
 						</toolChain>
 					</folderInfo>
 					<sourceEntries>
-						<entry excluding="Src/canard.c|Src/canard_stm32_driver.c|Src/can_controller.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
-						<entry excluding="Src/lighting_controller.cpp|Src/sk6812.cpp|Src/ws2812.cpp|Src/led.cpp|Src/rev4_lighting_control_state_classes.cpp|Src/rev5_lighting_control_state_classes.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
 						<entry excluding="pinecan_libcanard/tests|pinecan_libcanard/examples|pinecan_libcanard/drivers|pinecan_libcanard/canard" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="pinecan_linked_folders"/>
 					</sourceEntries>
 				</configuration>
@@ -513,10 +513,10 @@
 						</toolChain>
 					</folderInfo>
 					<sourceEntries>
-						<entry excluding="Src/canard.c|Src/canard_stm32_driver.c|Src/can_controller.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
-						<entry excluding="Src/lighting_demos.cpp" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Demos"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Demos"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
-						<entry excluding="Src/lighting_controller.cpp|Src/sk6812.cpp|Src/ws2812.cpp|Src/led.cpp|Src/rev4_lighting_control_state_classes.cpp|Src/rev5_lighting_control_state_classes.cpp" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Lighting"/>
 						<entry excluding="pinecan_libcanard/tests|pinecan_libcanard/examples|pinecan_libcanard/drivers|pinecan_libcanard/canard" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="pinecan_linked_folders"/>
 					</sourceEntries>
 				</configuration>

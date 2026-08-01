@@ -17,12 +17,11 @@
 #include "conversions.hpp"
 #include "new_pattern_types.hpp"
 
-// Declared here (not in conversions.hpp, which is shared with Tejas's
-// can_manager.hpp and must not be touched) — table size AND bounds-check
+
 // limit for Select_Pattern.
 static constexpr uint8_t STATE_COUNT = 9;
 
 // One row per state. Index matches LightingStateTransition exactly.
 extern const ZoneAppearance pattern_table[STATE_COUNT][CD_LENGTH];
 
-#endif /* INC_NEW_PATTERN_TABLE_HPP_ */
+#endi
