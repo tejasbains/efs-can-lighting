@@ -1,15 +1,17 @@
 # Metadata
 .metadata/
-.vscode/
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
 
 Debug/
 .Debug/
 Release/
 
-REV5 Debug/
-REV5 Release/
-REV4 Debug/
-REV4 Release/
+/REV4 Debug/
+/REV4 Release/
+/REV5 Debug/
+/REV5 Release/
 
 # Kiro spec / agent docs (not required to build)
 .kiro/
@@ -20,6 +22,6 @@ LIGHTING_OLD_VS_NEW.md
 
 # Generated build/tooling artifacts
 cmake-build-*/
-build/
+/build/
 compile_commands.json
 .cache/

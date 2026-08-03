@@ -28,7 +28,6 @@ static constexpr ChipType led_types[NUM_LEDS] = {
 static constexpr uint8_t  NUM_LEDS_PADDING = 10;
 static constexpr uint16_t PADDING_SIZE     = NUM_LEDS_PADDING * 32;
 
-/
 static constexpr uint16_t BANK_OUTPUT_BUFFER_SIZE = NUM_LEDS * 32 + PADDING_SIZE;
 static constexpr uint16_t DMA_OUTPUT_BUFFER_SIZE  = BANK_OUTPUT_BUFFER_SIZE * 2;
 

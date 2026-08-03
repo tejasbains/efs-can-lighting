@@ -24,4 +24,4 @@ static constexpr uint8_t STATE_COUNT = 9;
 // One row per state. Index matches LightingStateTransition exactly.
 extern const ZoneAppearance pattern_table[STATE_COUNT][CD_LENGTH];
 
-#endi
+#endif
